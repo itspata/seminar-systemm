@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ثبت نام سمینار</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<h2>ثبت نام سمینار</h2>
+
+</div>
+
+<nav>
+
+<a href="index.html">خانه</a>
+
+<a href="admin.html">مدیریت</a>
+
+</nav>
+
+</header>
+
+<section class="register-section">
+
+<div class="register-card">
+
+<h2>فرم ثبت نام</h2>
+
+<form id="registerForm">
+
+<input
+type="text"
+id="name"
+placeholder="نام"
+required>
+
+<input
+type="text"
+id="family"
+placeholder="نام خانوادگی"
+required>
+
+<input
+type="tel"
+id="phone"
+placeholder="شماره موبایل"
+maxlength="11"
+required>
+
+<h3>هزینه ثبت نام</h3>
+
+<div class="price-box">
+
+<p>ورودی سمینار</p>
+
+<span>200,000 تومان</span>
+
+</div>
+
+<h3>سفارش غذا (اختیاری)</h3>
+
+<div class="food-list">
+
+<label>
+
+<input type="checkbox" value="350000" data-name="چلوکباب کوبیده">
+
+چلوکباب کوبیده — 350,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="320000" data-name="جوجه کباب">
+
+جوجه کباب — 320,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="290000" data-name="زرشک پلو با مرغ">
+
+زرشک پلو با مرغ — 290,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="240000" data-name="قورمه سبزی">
+
+قورمه سبزی — 240,000 تومان
+
+</label>
+<label>
+
+<input type="checkbox" value="220000" data-name="قیمه">
+
+قیمه — 220,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="310000" data-name="فسنجان">
+
+فسنجان — 310,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="180000" data-name="کشک بادمجان">
+
+کشک بادمجان — 180,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="70000" data-name="سالاد شیرازی">
+
+سالاد شیرازی — 70,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="30000" data-name="دوغ">
+
+دوغ — 30,000 تومان
+
+</label>
+
+<label>
+
+<input type="checkbox" value="25000" data-name="نوشابه">
+
+نوشابه — 25,000 تومان
+
+</label>
+
+</div>
+
+<Textarea
+id="foodDescription"
+placeholder="توضیحات سفارش (مثلاً بدون پیاز، برنج بیشتر و ...)"
+rows="3"></Textarea>
+
+<div class="total-box">
+
+<p>جمع کل</p>
+
+<h3 id="totalPrice">200,000 تومان</h3>
+
+</div>
+
+<Button
+label="ادامه و انتخاب صندلی"
+submit
+block
+size="lg"
+/>
+
+</form>
+
+<p class="register-note">
+
+پس از ثبت اطلاعات، وارد بخش انتخاب میز و صندلی خواهید شد.
+
+</p>
+
+</div>
+
+</section>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>

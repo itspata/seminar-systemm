@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>سیستم مدیریت سمینار | فاطمه رنجبر</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<h2>Software Seminar</h2>
+
+<p>مهندسی نرم افزار</p>
+
+</div>
+
+<nav>
+
+<a href="index.html">خانه</a>
+
+<a href="register.html">ثبت نام</a>
+
+<a href="foods.html">غذا</a>
+
+<a href="profile.html">پروفایل</a>
+
+<a href="admin.html">مدیریت</a>
+
+</nav>
+
+<div class="top-info">
+
+<div class="clock">
+
+<i class="fa-solid fa-clock"></i>
+
+<span id="clock"></span>
+
+</div>
+
+<div class="date">
+
+<i class="fa-solid fa-calendar-days"></i>
+
+<span id="date"></span>
+
+</div>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<img src="img/banner.jpg.jpg" alt="Seminar Banner">
+
+</section>
+
+<section class="capacity">
+
+<div class="capacity-box">
+
+<h2>ظرفیت باقی مانده</h2>
+
+<div class="capacity-number">
+
+<span id="remainSeat">350</span>
+
+<span>/350</span>
+
+</div>
+
+<p>
+
+پس از تکمیل ظرفیت، ثبت نام بسته خواهد شد.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="menu-cards">
+
+<div class="card">
+
+<i class="fa-solid fa-user-plus"></i>
+
+<h3>ثبت نام</h3>
+
+<p>
+
+ثبت نام در سمینار و پرداخت هزینه
+
+</p>
+
+<button onclick="window.location.href='register.html'">
+
+ثبت نام
+
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-utensils"></i>
+
+<h3>منوی غذا</h3>
+
+<p>
+
+سفارش انواع غذاهای ایرانی
+
+</p>
+
+<button onclick="window.location.href='foods.html'">
+
+مشاهده
+
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-chair"></i>
+
+<h3>انتخاب میز</h3>
+
+<p>
+
+انتخاب میز و صندلی
+
+</p>
+
+<button onclick="window.location.href='seats.html'">
+
+انتخاب
+
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-id-card"></i>
+
+<h3>بلیت من</h3>
+
+<p>
+
+مشاهده بلیت ثبت نام
+
+</p>
+
+<button onclick="window.location.href='ticket.html'">
+
+مشاهده
+
+</button>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<h2>
+
+درباره سمینار
+
+</h2>
+
+<p>
+
+این سمینار با هدف معرفی رشته مهندسی نرم افزار، مسیر شغلی، مهارت‌های مورد نیاز، پروژه‌های نرم افزاری، هوش مصنوعی، طراحی وب، پایتون و آینده شغلی مهندس نرم افزار برگزار می‌شود.
+
+</p>
+
+</section>
+<section class="services">
+
+<div class="service-box">
+
+<i class="fa-solid fa-code"></i>
+
+<h3>مهارت‌ها</h3>
+
+<ul>
+
+<li>Python</li>
+
+<li>HTML5</li>
+
+<li>CSS3</li>
+
+<li>JavaScript</li>
+
+<li>Responsive Web Design</li>
+
+<li>UI / UX Design</li>
+
+<li>Git & GitHub</li>
+
+<li>Problem Solving</li>
+
+</ul>
+
+</div>
+
+<div class="service-box">
+
+<i class="fa-solid fa-briefcase"></i>
+
+<h3>آینده شغلی</h3>
+
+<ul>
+
+<li>Software Engineer</li>
+
+<li>Frontend Developer</li>
+
+<li>Backend Developer</li>
+
+<li>Python Developer</li>
+
+<li>Full Stack Developer</li>
+
+<li>AI Developer</li>
+
+<li>Mobile Developer</li>
+
+</ul>
+
+</div>
+
+<div class="service-box">
+
+<i class="fa-solid fa-user-graduate"></i>
+
+<h3>ارائه دهنده</h3>
+
+<p>فاطمه رنجبر</p>
+
+<p>Fatemeh Ranjbar</p>
+
+<p>Software Engineer</p>
+
+<p>Seminar 2036</p>
+
+</div>
+
+</section>
+
+
+
+<section id="comments" class="comments">
+
+<h2>نظرات کاربران</h2>
+
+<div class="comment-form">
+
+<input
+type="text"
+id="username"
+placeholder="نام">
+
+<textarea
+id="usercomment"
+placeholder="نظر خود را بنویسید..."></textarea>
+
+<button id="sendComment">
+
+ثبت نظر
+
+</button>
+
+</div>
+
+<div id="commentList"></div>
+
+</section>
+
+
+
+<section id="contact" class="contact">
+
+<h2>
+
+ارتباط با ما
+
+</h2>
+
+<div class="contact-grid">
+
+<div>
+
+<i class="fa-solid fa-phone"></i>
+
+<p>
+
+09123456789
+
+</p>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-envelope"></i>
+
+<p>
+
+fatemeh.ranjbar2036@gmail.com
+
+</p>
+
+</div>
+
+<div>
+
+<i class="fa-brands fa-instagram"></i>
+
+<p>
+
+@fatemeh_ranjbar_sw_engineer
+
+</p>
+
+</div>
+
+<div>
+
+<i class="fa-brands fa-telegram"></i>
+
+<p>
+
+@fatemeh_ranjbar_sw_engineer
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<footer>
+
+<p>
+
+© 2036 Software Engineering Seminar
+
+</p>
+
+<p>
+
+Designed by Fatemeh Ranjbar
+
+</p>
+
+</footer>
+
+
+
+<div class="calculator-button">
+
+<i class="fa-solid fa-calculator"></i>
+
+</div>
+
+
+
+<div class="calculator">
+
+<div class="calculator-screen">
+
+<input
+type="text"
+id="screen"
+readonly>
+
+</div>
+
+<div class="calculator-buttons">
+
+<button>7</button>
+<button>8</button>
+<button>9</button>
+<button>/</button>
+
+<button>4</button>
+<button>5</button>
+<button>6</button>
+<button>*</button>
+
+<button>1</button>
+<button>2</button>
+<button>3</button>
+<button>-</button>
+
+<button>0</button>
+<button>.</button>
+<button>=</button>
+<button>+</button>
+
+<button class="clear">
+
+C
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
